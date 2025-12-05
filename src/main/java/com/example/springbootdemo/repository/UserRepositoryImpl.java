@@ -1,4 +1,4 @@
-package com.example.springbootdemo.repository;
+/*package com.example.springbootdemo.repository;
 
 import com.example.springbootdemo.model.User;
 import org.springframework.stereotype.Repository;
@@ -11,9 +11,9 @@ public class UserRepositoryImpl implements UserRepository {
 
     private final List<User> users = new ArrayList<>(
             List.of(
-                    new User(34L, "Magomedov Magomed", 56),
-                    new User(35L, "Michael Michael", 45),
-                    new User(36L, "Djon Lenin", 60)
+                    new User(34L, "Magomedov Magomed", "mag@m.ru"),
+                    new User(35L, "Michael Michael", "mich@aa.com"),
+                    new User(36L, "Djon Lenin", "lenin@vk.com")
             )
     );
 
@@ -22,4 +22,4 @@ public class UserRepositoryImpl implements UserRepository {
         return users;
     }
 
-}
+}*/
