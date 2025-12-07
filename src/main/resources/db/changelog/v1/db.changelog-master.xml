@@ -11,4 +11,13 @@
     <changeSet id="create-users-table" author="admin">
         <sqlFile path="db/changelog/create_user_table.sql" />
     </changeSet>
+
+    <changeSet id="create-orders-table" author="admin">
+        <sqlFile path="db/changelog/create_orders_table.sql" />
+    </changeSet>
+
+    <changeSet id="add-orders-table-status-column" author="admin">
+        <sqlFile path="db/changelog/alter_orders_add_status.sql" />
+    </changeSet>
+
 </databaseChangeLog>
