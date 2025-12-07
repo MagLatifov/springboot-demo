@@ -4,7 +4,11 @@
                    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
                    https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
 
-    <changeSet id="2" author="admin">
+    <changeSet id="create-product-table" author="admin">
+        <sqlFile path="db/changelog/create_product_table.sql" />
+    </changeSet>
+
+    <changeSet id="create-users-table" author="admin">
         <sqlFile path="db/changelog/create_user_table.sql" />
     </changeSet>
 </databaseChangeLog>
