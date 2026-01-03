@@ -56,7 +56,7 @@ public class SpringbootDemoApplication {
 //            category.addProductCategory(product2);
 //            category.addProductCategory(product3);
 //            em.persist(category);
-            // em.persist(product1);
+           // em.persist(product1);
            // em.persist(product2);
            // em.persist(product3);
 

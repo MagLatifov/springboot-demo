@@ -32,6 +32,7 @@ public class OrderService {
     public void add(OrderDTO dto) {
         repository.save(OrderMapper.toEntity(dto));
     }
+
     public boolean update(Long id, OrderDTO dto) {
         Order order = repository.findById(id);
         if (order == null) return false;
