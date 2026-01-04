@@ -18,7 +18,7 @@ public class OrderBase {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @NotNull(message = "Имя покупателя не должно быть пустым")
+    //@NotNull(message = "Имя покупателя не должно быть пустым")
     @Column(name = "customer_name" , nullable = false, length = 150)
     private String customerName;
 
