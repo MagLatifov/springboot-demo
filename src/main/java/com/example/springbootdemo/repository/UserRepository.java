@@ -2,8 +2,11 @@ package com.example.springbootdemo.repository;
 
 import com.example.springbootdemo.model.User;
 
-import java.util.List;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface UserRepository {
-    List<User> getAll();
+//import java.util.List;
+@Repository
+public interface UserRepository extends JpaRepository<User, Long> {
+    //List<User> getAll();
 }

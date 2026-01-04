@@ -13,9 +13,9 @@ public class HelloController {
 
     List<User> users = new ArrayList<>(
          List.of(
-                 new User(34L, "Magomedov Magomed", 56),
-                 new User(35L, "Michael Michael", 45),
-                 new User(36L, "Djon Lenin", 60)
+                 new User(34L, "Magomedov Magomed", "mag@m.ru"),
+                 new User(35L, "Michael Michael", "mich@aa.com"),
+                 new User(36L, "Djon Lenin", "lenin@vk.com")
          )
     );
 
